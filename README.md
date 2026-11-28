@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0303-range-sum-query-immutable) |
+| [0347-top-k-frequent-elements](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0387-first-unique-character-in-a-string) |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Queue
 |  |
@@ -90,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Design
@@ -208,13 +212,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0347-top-k-frequent-elements) |
 | [1046-last-stone-weight](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/1046-last-stone-weight) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
