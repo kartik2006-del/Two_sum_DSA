@@ -7,10 +7,12 @@ class Solution(object):
                 freq[nums[i]]+=1
             else:
                 freq[nums[i]]=1
-        heap=[]
-        for j in freq:
-            heapq.heappush(heap,(freq[j],j))
-            while len(heap)>k:
-                heapq.heappop(heap)
-        return [num for freq, num in heap]
+        arr=[]
+        for i in freq:
+            heapq.heappush(arr,(freq[i],i))
+            while len(arr)>k:
+                heapq.heappop(arr)
+        return [num for freq,num in arr]
+
+        
         
