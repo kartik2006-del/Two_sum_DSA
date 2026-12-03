@@ -1,29 +1,27 @@
 class Solution(object):
     def searchRange(self, nums, target):
         first=-1
-        last=-1
-        left=0
-        right=len(nums)-1
-        while left<=right:
-            mid=(left+right)//2
+        l=0
+        r=len(nums)-1
+        while r>=l:
+            mid=(l+r)//2
             if nums[mid]==target:
                 first=mid
-                right=mid-1
+                r=mid-1
             elif nums[mid]>target:
-                right=mid-1
+                r=mid-1
             else:
-                left=mid+1
-        left=0
-        right=len(nums)-1
-        while left<=right:
-            mid=(left+right)//2
+                l=mid+1
+        last=-1
+        low=0
+        high=len(nums)-1
+        while high>=low:
+            mid=(low+high)//2
             if nums[mid]==target:
                 last=mid
-                left=mid+1
+                low=mid+1
             elif nums[mid]>target:
-                right=mid-1
+                high=mid-1
             else:
-                left=mid+1
+                low=mid+1
         return [first,last]
-
-        
