@@ -1,14 +1,14 @@
 class Solution(object):
-    from collections import deque
     def validPath(self, n, edges, source, destination):
-        queue=deque([source])
-        visited={source}
+        from collections import deque
         graph={}
         for i in range(n):
             graph[i]=[]
         for u,v in edges:
             graph[u].append(v)
             graph[v].append(u)
+        queue=deque([source])
+        visited={source}
         while queue:
             node=queue.popleft()
             if node==destination:
@@ -18,5 +18,6 @@ class Solution(object):
                     visited.add(neighbour)
                     queue.append(neighbour)
         return False
+
 
         
