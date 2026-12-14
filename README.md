@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0695-max-area-of-island](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0733-flood-fill) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0226-invert-binary-tree) |
+| [0695-max-area-of-island](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0226-invert-binary-tree) |
+| [0695-max-area-of-island](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/1971-find-if-path-exists-in-graph) |
@@ -247,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
@@ -255,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/kartik2006-del/Two_sum_DSA/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
