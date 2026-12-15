@@ -1,9 +1,9 @@
 class Solution(object):
     def groupAnagrams(self, strs):
-        freq={}
+        group={}
         for i in strs:
-            key=''.join(sorted(i))
-            if key not in freq:
-                freq[key]=[]
-            freq[key].append(i)
-        return list(freq.values())
+            keyword="".join(sorted(i))
+            if keyword not in group:
+                group[keyword]=[]
+            group[keyword].append(i)
+        return group.values()
