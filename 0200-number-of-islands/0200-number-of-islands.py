@@ -5,9 +5,9 @@ class Solution(object):
         count=0
         def dfs(r,c):
             if r<0 or r>=rows or c<0 or c>=cols:
-                return 
-            if grid[r][c]=='0':
                 return
+            elif grid[r][c]=='0':
+                return 
             grid[r][c]='0'
             dfs(r-1,c)
             dfs(r+1,c)
@@ -19,5 +19,3 @@ class Solution(object):
                     count+=1
                     dfs(r,c)
         return count
-                    
-                                    
