@@ -1,14 +1,14 @@
 class Solution(object):
     def orangesRotting(self, grid):
         from collections import deque
-        rows=len(grid)
-        cols=len(grid[0])
         queue=deque()
         fresh=0
+        rows=len(grid)
+        cols=len(grid[0])
         for r in range(rows):
             for c in range(cols):
                 if grid[r][c]==2:
-                    queue.append([r,c])
+                    queue.append((r,c))
                 elif grid[r][c]==1:
                     fresh+=1
         minute=0
@@ -28,3 +28,5 @@ class Solution(object):
             return minute
         else:
             return -1
+
+                   
