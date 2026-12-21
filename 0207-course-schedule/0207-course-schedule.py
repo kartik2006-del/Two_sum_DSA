@@ -1,11 +1,11 @@
 class Solution(object):
-    def canFinish(self, numCourses, prerequisites):
+    def canFinish(self, numCourse, prerequisites):
         from collections import deque
+        complete=0
         queue=deque()
-        completed=0
         graph={}
-        indegree=[0]*numCourses
-        for i in range(numCourses):
+        indegree=[0]*numCourse
+        for i in range(numCourse):
             graph[i]=[]
         for u,v in prerequisites:
             graph[v].append(u)
@@ -15,10 +15,10 @@ class Solution(object):
                 queue.append(j)
         while queue:
             node=queue.popleft()
-            completed+=1
+            complete+=1
             for neighbour in graph[node]:
                 indegree[neighbour]-=1
                 if indegree[neighbour]==0:
                     queue.append(neighbour)
-        return completed==numCourses
-
+        return numCourse==complete
+            
