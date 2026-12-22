@@ -1,7 +1,4 @@
 class Solution(object):
     def containsDuplicate(self, nums):
-        s=set(nums)
-        if len(s)!=len(nums):
-            return True
-        else:
-            return False
+        s1=set(nums)
+        return len(nums)!=len(s1)
