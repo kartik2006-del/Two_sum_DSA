@@ -1,9 +1,9 @@
 class Solution(object):
     def groupAnagrams(self, strs):
         group={}
-        for i in strs:
-            keyword="".join(sorted(i))
+        for word in strs:
+            keyword="".join(sorted(word))
             if keyword not in group:
                 group[keyword]=[]
-            group[keyword].append(i)
+            group[keyword].append(word)
         return group.values()
