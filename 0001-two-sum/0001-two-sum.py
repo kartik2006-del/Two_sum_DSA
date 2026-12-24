@@ -1,9 +1,8 @@
 class Solution(object):
     def twoSum(self, nums, target):
-        freq={}
+        seen={}
         for i in range(len(nums)):
             need=target-nums[i]
-            if need in freq:
-                return [freq[need],i]
-            freq[nums[i]]=i
-        
+            if need in seen:
+                return [seen[need],i]
+            seen[nums[i]]=i
