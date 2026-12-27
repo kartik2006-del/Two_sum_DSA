@@ -1,8 +1,9 @@
 class Solution(object):
     def twoSum(self, nums, target):
         seen={}
-        for i in range(len(nums)):
-            need=target-nums[i]
+        for num in range(len(nums)):
+            need=target-nums[num]
             if need in seen:
-                return [seen[need],i]
-            seen[nums[i]]=i
+                return [seen[need],num]
+            seen[nums[num]]=num
+        
