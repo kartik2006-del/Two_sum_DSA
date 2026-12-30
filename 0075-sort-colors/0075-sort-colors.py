@@ -1,7 +1,13 @@
 class Solution(object):
     def sortColors(self, nums):
-        for i in range(len(nums)):
-            for j in range(len(nums)-1):
-                if nums[j]>nums[j+1]:
-                    nums[j+1],nums[j]=nums[j],nums[j+1]
-        return nums        
+        freq={}
+        idx=0
+        for i in nums:
+            if i in freq:
+                freq[i]+=1
+            else:
+                freq[i]=1
+        for color in range(3):
+            for j in range(freq.get(color,0)):
+                nums[idx]=color
+                idx+=1
