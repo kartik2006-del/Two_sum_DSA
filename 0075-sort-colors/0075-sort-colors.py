@@ -1,13 +1,16 @@
 class Solution(object):
     def sortColors(self, nums):
-        freq={}
-        idx=0
-        for i in nums:
-            if i in freq:
-                freq[i]+=1
+        low=0
+        high=len(nums)-1
+        mid=0
+        while high>=mid:
+            if nums[mid]==0:
+                nums[mid],nums[low]=nums[low],nums[mid]
+                low+=1
+                mid+=1
+            elif nums[mid]==1:
+                mid+=1
             else:
-                freq[i]=1
-        for color in range(3):
-            for j in range(freq.get(color,0)):
-                nums[idx]=color
-                idx+=1
+                nums[mid],nums[high]=nums[high],nums[mid]
+                high-=1
+            
